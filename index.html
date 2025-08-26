@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Страховой агент которому доверяют — Анастасия Ляпина</title>
+  <meta name="description" content="ОСАГО для нерезидентов РФ, ОГПО в Казахстане, ОСАГО Кыргызстан, ДМС для нерезидентов. Быстрое онлайн-оформление, наличная/безналичная оплата (РФ/КЗ)." />
+  <meta name="theme-color" content="#0A0A0A" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0d10;
+      --card:#12151a;
+      --muted:#9aa4b2;
+      --text:#e9eef5;
+      --accent:#ff6a00;
+      --ok:#1fb97a;
+      --danger:#ef4444;
+      --ring: rgba(255,106,0,.35);
+      --radius:20px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;background:radial-gradient(1200px 600px at 80% -10%, rgba(255,106,0,.12), transparent 60%), var(--bg);color:var(--text);font:16px/1.5 Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .wrap{max-width:1120px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;background:linear-gradient(180deg, rgba(11,13,16,.95), rgba(11,13,16,.6));backdrop-filter:saturate(1.2) blur(8px);z-index:50;border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav{display:flex;gap:16px;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#1a1f27,#0f1218);border:1px solid rgba(255,255,255,.08);display:grid;place-items:center}
+    .logo svg{width:22px;height:22px;fill:var(--accent)}
+    .brand h1{font:700 18px Montserrat,Inter;margin:0}
+    .nav a.btn{padding:10px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.12)}
+    .cta{background:var(--accent);color:#0b0d10;border:0;font-weight:700}
+
+    .hero{padding:48px 0 24px;display:grid;grid-template-columns: 1.05fr .95fr;gap:28px;align-items:center}
+    .tag{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);padding:6px 10px;border-radius:999px;color:var(--muted)}
+    .title{font:800 clamp(28px, 4vw, 44px) Montserrat,Inter;margin:14px 0}
+    .subtitle{color:var(--muted);max-width:56ch}
+    .hero .buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+    .button{display:inline-flex;gap:10px;align-items:center;padding:12px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.12);transition:.2s ease;will-change:transform}
+    .button:hover{transform:translateY(-1px);box-shadow:0 10px 30px -12px var(--ring)}
+    .button.primary{background:var(--accent);color:#0b0d10;border:0;font-weight:700}
+    .hero-media{position:relative}
+    .card-photo{background:linear-gradient(180deg,#151922,#0f1319);padding:14px;border-radius:var(--radius);border:1px solid rgba(255,255,255,.08)}
+    .photo{aspect-ratio:3/4;object-fit:cover;border-radius:16px}
+    .ribbons{position:absolute;inset:auto 14px 14px auto;display:flex;flex-direction:column;gap:8px}
+    .ribbon{background:#0e1117;border:1px solid rgba(255,255,255,.08);color:var(--muted);padding:8px 12px;border-radius:999px;font-size:13px}
+
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+    .section{padding:20px 0}
+    .card{grid-column:span 6;background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:18px}
+    .card h3{margin:0 0 8px 0;font:700 18px Inter}
+    .card p{margin:0;color:var(--muted)}
+    .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;border:1px dashed rgba(255,255,255,.18);color:var(--muted);font-size:13px}
+
+    .req{grid-column:span 12;display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+    .list{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:18px}
+    .list ul{margin:8px 0 0 0;padding:0 0 0 18px}
+    .list li{margin:8px 0}
+
+    .contact{grid-column:span 12;background:linear-gradient(180deg,#12151a,#0e1116);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:20px}
+    form{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px}
+    .field{display:flex;flex-direction:column;gap:6px}
+    label{font-size:13px;color:var(--muted)}
+    input,select,textarea{background:#0c0f14;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:12px;color:var(--text);font:inherit}
+    textarea{min-height:112px}
+    .full{grid-column:1/-1}
+
+    footer{padding:40px 0 80px;color:var(--muted)}
+    .foot-grid{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+    .mini{display:flex;gap:8px;flex-wrap:wrap}
+
+    @media (max-width: 980px){
+      .hero{grid-template-columns:1fr;gap:18px}
+      .req{grid-template-columns:1fr}
+      .card{grid-column:span 12}
+      form{grid-template-columns:1fr}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Страховой агент Анастасия Ляпина",
+    "image": "agent.jpg",
+    "description": "ОСАГО/ОГПО/ДМС. Онлайн-оформление. Оплата РФ/КЗ, наличная и безналичная.",
+    "areaServed": ["Россия","Казахстан","Кыргызстан"],
+    "telephone": "+77057980317",
+    "email": "famsvko@mail.ru",
+    "url": "https://example.com"
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2l2.2 5.8L20 9l-4.5 3.5L16 19l-4-2.6L8 19l.5-6.4L4 9l5.8-1.2L12 2z"/></svg>
+        </div>
+        <div>
+          <h1>Анастасия Ляпина</h1>
+          <div style="color:var(--muted);font-size:13px">страховой агент, которому доверяют</div>
+        </div>
+      </div>
+      <div class="mini">
+        <a class="btn" href="tel:+77057980317">Позвонить</a>
+        <a class="btn" href="mailto:famsvko@mail.ru">Написать на e‑mail</a>
+        <a class="btn cta" href="https://wa.me/77057980317" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <span class="tag">Онлайн‑оформление • РФ / КЗ • Нал / Безнал</span>
+        <h2 class="title">ОСАГО / ОГПО / ДМС — быстро, надёжно, по лучшим тарифам</h2>
+        <p class="subtitle">Оформляю полисы для резидентов и нерезидентов: Россия, Казахстан, Кыргызстан. Проверяю КБМ, подбираю выгодные условия, сопровождаю до получения полиса.</p>
+        <div class="buttons">
+          <a class="button primary" href="#form">Получить расчёт за 10–15 минут</a>
+          <a class="button" href="#req">Что нужно для оформления</a>
+        </div>
+        <div class="mini" style="margin-top:14px">
+          <span class="badge">Выдача PDF / e‑полис</span>
+          <span class="badge">Проверка по базам</span>
+          <span class="badge">Поддержка 7 дней в неделю</span>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="card-photo">
+          <img class="photo" src="agent.jpg" alt="Анастасия Ляпина с доберманом — страховой агент" />
+        </div>
+        <div class="ribbons">
+          <div class="ribbon">10+ стран клиентов</div>
+          <div class="ribbon">Сотни оформленных полисов</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="grid">
+        <div class="card" style="grid-column:span 12"><h3>Услуги</h3></div>
+        <div class="card">
+          <h3>ОСАГО для нерезидентов (Россия)</h3>
+          <p>Легковые категории B, коммерческие C, автобусы D, мотоциклы A, прицепы. Для въезда в РФ на срок временного пребывания. Быстрое оформление онлайн.</p>
+        </div>
+        <div class="card">
+          <h3>ОГПО в Казахстане</h3>
+          <p>Полисы для граждан РК. Подбор страховой, проверка истории, электронный полис с моментальной доставкой.</p>
+        </div>
+        <div class="card">
+          <h3>ОГПО для нерезидентов (Казахстан)</h3>
+          <p>Страхование автомобилей иностранных граждан на территории РК. Сроки от краткосрочных до годовых.</p>
+        </div>
+        <div class="card">
+          <h3>ОСАГО Кыргызстан</h3>
+          <p>Для резидентов и нерезидентов Кыргызской Республики. Оформление дистанционно, e‑полис.</p>
+        </div>
+        <div class="card" style="grid-column:span 12">
+          <h3>Медицина — ДМС</h3>
+          <p>Добровольное медицинское страхование для нерезидентов РФ: подберу программу лечения и страховые суммы под задачу, отправлю готовый полис на e‑mail/WhatsApp.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="req">
+      <div class="grid req">
+        <div class="list">
+          <h3>Что нужно для оформления</h3>
+          <ul>
+            <li>Удостоверение личности (обе стороны) или загранпаспорт <b>+ страница с регистрацией</b>.</li>
+            <li>Водительское удостоверение (обе стороны) каждого допущенного водителя.</li>
+            <li>Техпаспорт / ПТС или СРТС на ТС (для прицепа — также документ на прицеп).</li>
+            <li>Адрес регистрации и контактный телефон.</li>
+          </ul>
+          <p style="color:var(--muted);margin-top:10px">Можно прислать фото/сканы в WhatsApp или вложить в форму ниже.</p>
+        </div>
+        <div class="list">
+          <h3>Оплата и сроки</h3>
+          <ul>
+            <li>Оплата: наличная и безналичная (РФ / КЗ).</li>
+            <li>Оформление онлайн: обычно 10–30 минут после проверки данных.</li>
+            <li>Доставка: электронный полис в PDF на e‑mail и мессенджер.</li>
+            <li>Поддержка: консультации по продлению, изменениям, возвратам.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="form">
+      <div class="contact">
+        <div class="grid" style="grid-template-columns:repeat(12,1fr)">
+          <div style="grid-column:span 7">
+            <h3>Быстрый расчёт / оформление</h3>
+            <form name="quote" onsubmit="event.preventDefault(); window.open('https://wa.me/77057980317?text='+encodeURIComponent('Здравствуйте! Хочу оформить полис. '+new FormData(this).get('name')+' | '+new FormData(this).get('phone')),'_blank');">
+              <div class="field"><label>Ваше имя</label><input name="name" required placeholder="Имя"></div>
+              <div class="field"><label>Телефон / WhatsApp</label><input name="phone" required placeholder="+7 ..."></div>
+              <div class="field"><label>Страна/тип полиса</label>
+                <select name="product" required>
+                  <option value="ОСАГО РФ (нерезиденты)">ОСАГО РФ (нерезиденты)</option>
+                  <option value="ОГПО Казахстан">ОГПО Казахстан</option>
+                  <option value="ОГПО Казахстан (нерезиденты)">ОГПО Казахстан (нерезиденты)</option>
+                  <option value="ОСАГО Кыргызстан">ОСАГО Кыргызстан</option>
+                  <option value="ДМС (нерезиденты РФ)">ДМС (нерезиденты РФ)</option>
+                </select>
+              </div>
+              <div class="field full"><label>Комментарий</label><textarea name="msg" placeholder="Марка/модель авто, объём двигателя, стаж, КБМ если знаете…"></textarea></div>
+              <div class="full">
+                <button class="button primary" type="submit">Отправить заявку в WhatsApp</button>
+                <a class="button" style="margin-left:8px" href="mailto:famsvko@mail.ru?subject=Заявка на полис&body=Здравствуйте, прошу расчёт по полису">Отправить на e‑mail</a>
+              </div>
+            </form>
+          </div>
+          <div style="grid-column:span 5">
+            <h3>Контакты</h3>
+            <div class="mini" style="margin:8px 0 14px 0">
+              <span class="badge">WhatsApp: <a href="https://wa.me/77057980317" target="_blank" rel="noopener">+7 705 798 0317</a></span>
+              <span class="badge">E‑mail: <a href="mailto:famsvko@mail.ru">famsvko@mail.ru</a></span>
+              <span class="badge">Instagram: <a href="https://instagram.com/lisi4ka_girl" target="_blank" rel="noopener">@lisi4ka_girl</a></span>
+            </div>
+            <p class="muted">Работаю онлайн: Россия • Казахстан • Кыргызстан. Документы принимаю в мессенджерах, оригиналы не требуются для выпуска e‑полиса.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap foot-grid">
+        <div>
+          © <span id="y"></span> Анастасия Ляпина. Все права защищены.
+          <div class="mini" style="margin-top:6px">
+            <span class="badge">Конфиденциальность: персональные данные используются только для оформления полиса</span>
+          </div>
+        </div>
+        <div class="mini">
+          <span class="badge">РФ / КЗ — нал/безнал</span>
+          <span class="badge">Онлайн‑подпись</span>
+          <span class="badge">PDF‑полис</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
